@@ -1,9 +1,9 @@
 // Typed text effect
 const phrases = [
   'Desenvolvimento Full Stack',
-  'Backend com PHP & MySQL',
-  'Interfaces com Bootstrap',
-  'Bagagem em C# .NET & Vue.js',
+  'Backend com C# & .NET',
+  'Frontend com Vue.js',
+  'Também PHP & MySQL',
   'Sistemas sob medida'
 ]
 

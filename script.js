@@ -1,8 +1,9 @@
 // Typed text effect
 const phrases = [
-  'Desenvolvedor Full Stack',
+  'Desenvolvimento Full Stack',
   'Backend com C# & .NET',
   'Frontend com Vue.js',
+  'Sistemas sob medida',
   'Focado em qualidade'
 ]
 

@@ -1,10 +1,10 @@
 // Typed text effect
 const phrases = [
   'Desenvolvimento Full Stack',
-  'Backend com C# & .NET',
-  'Frontend com Vue.js',
-  'Sistemas sob medida',
-  'Focado em qualidade'
+  'Backend com PHP & MySQL',
+  'Interfaces com Bootstrap',
+  'Bagagem em C# .NET & Vue.js',
+  'Sistemas sob medida'
 ]
 
 let phraseIndex = 0

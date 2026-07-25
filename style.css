@@ -176,6 +176,14 @@ section {
 }
 .btn-ghost:hover { color: var(--text); border-color: var(--accent); background: var(--accent-dim); }
 
+.wa-icon { width: 18px; height: 18px; flex-shrink: 0; }
+
+.btn-wa {
+  margin-bottom: 48px;
+  padding: 14px 32px;
+  font-weight: 600;
+}
+
 /* ===== HERO ===== */
 #hero {
   position: relative;
@@ -336,6 +344,8 @@ section {
 .code-body .kw { color: #6f8dff; }
 .code-body .cls { color: #9fc0ff; }
 .code-body .str { color: #6ee7d3; }
+.code-body .var { color: #c3ceff; }
+.code-body .cmt { color: #55618c; }
 
 /* ===== SOBRE ===== */
 #sobre { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-alt) 100%); }
@@ -596,6 +606,33 @@ footer .accent { font-weight: 700; letter-spacing: 0.1em; }
   opacity: 0.8;
 }
 
+/* ===== WHATSAPP FLUTUANTE ===== */
+.wa-float {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 99;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border-radius: 999px;
+  background: var(--gradient);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid rgba(120, 150, 255, 0.35);
+  box-shadow: 0 10px 30px rgba(47, 87, 255, 0.35);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.wa-float svg { width: 22px; height: 22px; flex-shrink: 0; }
+
+.wa-float:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(47, 87, 255, 0.5);
+}
+
 /* ===== RESPONSIVE ===== */
 @media (max-width: 900px) {
   #hero {
@@ -642,8 +679,17 @@ footer .accent { font-weight: 700; letter-spacing: 0.1em; }
   .projects-grid { grid-template-columns: 1fr; }
   .skills-grid { grid-template-columns: 1fr; }
   .hero-actions { justify-content: center; }
-  .hero-socials { justify-content: center; }
+  .hero-socials { justify-content: center; gap: 12px; }
   .brand-name { letter-spacing: 0.16em; font-size: 0.95rem; }
+
+  .wa-float {
+    right: 16px;
+    bottom: 16px;
+    padding: 15px;
+    border-radius: 50%;
+  }
+  .wa-float-text { display: none; }
+  .btn-wa { width: 100%; justify-content: center; text-align: center; }
 }
 
 /* ===== SCROLL ANIMATIONS ===== */
